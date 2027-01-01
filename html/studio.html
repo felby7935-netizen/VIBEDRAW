@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIBEDRAW</title>
+    <link rel="icon" type="image/png" href="/images/vibedraw.png">
+    <link rel="stylesheet" href="/css/canvas.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+
+</head>
+<body>  
+   <div id="page">
+
+   <div id="left">
+    <div class="swatch"data-hex ="rainbow" style="background: conic-gradient(#FF4D4D, #FF9F43, #FFD166, #5CFF8A, #4D9CFF, #7C5CFF, #FF4D4D);"></div>
+    <div class="swatch"  data-hex ="#FFFFFF" style="background: #FFFFFF;"></div>
+    <div class="swatch" data-hex ="#FF4FA3" style="background: #FF4FA3;"></div>
+    <div class="swatch" data-hex ="#2EE6D6" style="background: #2EE6D6;"></div>
+    <div class="swatch" data-hex ="#228B22" style="background: #228B22;"></div>
+    <div class="swatch" data-hex ="#000000" style="background: #000000;"></div>
+    <div class="swatch" data-hex ="#7C5CFF" style="background: #7C5CFF;"></div>
+
+     <div class="swatch" data-hex ="#FF00FF" style="background: #FF00FF;"></div>
+    <div class="swatch" data-hex ="#CCFF00" style="background: #CCFF00;"></div>
+    <div class="swatch" data-hex ="#DDA0DD" style="background: #DDA0DD ;"></div>
+    <div class="swatch" data-hex ="#FF007F" style="background: #FF007F;"></div>
+    <div class="swatch" data-hex ="#FFD700" style="background: #FFD700;"></div>
+    <div class="swatch" data-hex ="#1F51FF" style="background: #1F51FF;"></div>
+
+    <div class="swatch" data-hex ="#FF4D4D" style="background: #FF4D4D;"></div>
+    <div class="swatch" data-hex ="#FF9F43" style="background: #FF9F43;"></div>
+    <div class="swatch" data-hex ="#4B0082" style="background: #4B0082;"></div>
+</div>
+    <div id="middle">
+        <div id="stage">
+            <video id="webcam" width="640" height="480" autoplay playsinline muted></video>
+            <canvas id="myCanvas" width="640" height="480"></canvas>
+        </div>
+    </div>
+
+      <div id="right">
+        <div class="brush" data-brush="brush"><i class="ti ti-brush"></i></div>
+        <div class="brush" data-brush="pencil"><i class="ti ti-pencil"></i></div>
+        <div class="brush" data-brush="highlight"><i class="ti ti-highlight"></i></div>
+        <div class="brush" data-brush="paint"><i class="ti ti-paint"></i></div>
+        <div class="brush" data-brush="spray"><i class="ti ti-spray"></i></div>
+        <div class="brush" data-brush="dots"><i class="ti ti-dots"></i></div>
+        <div class="brush" data-brush="sun"><i class="ti ti-sun"></i></div>
+        <div class="brush" data-brush="eraser"><i class="ti ti-eraser"></i></div>
+        <div class="brush" data-action="undo"><i class="ti ti-arrow-back-up"></i></div>
+        <div class="brush" data-action="clear"><i class="ti ti-trash"></i></div>
+
+        <div class="divider"></div>
+
+        <div class="size" data-size="thin"><span class="dot-s"></span></div>
+        <div class="size" data-size="medium"><span class="dot-m"></span></div>
+        <div class="size" data-size="thick"><span class="dot-l"></span></div>
+    </div>
+
+<script type="module" src="/javascript/canvas.js"></script>
+</body>
+</html>
